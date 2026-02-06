@@ -10,4 +10,11 @@ public class Prism
         width = w;
         height = h;
     }
+
+    public void setHeight(int height) { this.height = height; }
+    public void setLength(int length) { this.length = length; }
+    public void setWidth(int width) { this.width = width; }
+    public String dimensions() { return "Length: " + length + "\nWidth: " + width + "\nHeight: " + height; }
+    public int volume() { return width * length * height; }
+    public int surfaceArea() { return 2 * (length * width + length * height + width * height); }
 }
