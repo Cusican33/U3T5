@@ -92,7 +92,74 @@ public class Main
         surfaceArea = prism.surfaceArea();
         System.out.println(vol);
         System.out.println(surfaceArea);
+        System.out.println();
 
+        Spinner spinner = new Spinner(10);
+        spinner.spin();  System.out.println(spinner.getSpinValue());
+        System.out.println(spinner.getSpinCount());
+        System.out.println(spinner.getSpinSum());
+        System.out.println(spinner.averageSpin() + "\n");
+
+        spinner.spin();
+        System.out.println(spinner.getSpinValue());
+        System.out.println(spinner.getSpinCount());
+        System.out.println(spinner.getSpinSum());
+        System.out.println(spinner.averageSpin() + "\n");
+
+        spinner.spin();
+        System.out.println(spinner.getSpinValue());
+        System.out.println(spinner.getSpinCount());
+        System.out.println(spinner.getSpinSum());
+        System.out.println(spinner.averageSpin() + "\n");
+
+        spinner.spin();
+        System.out.println(spinner.getSpinValue());
+        System.out.println(spinner.getSpinCount());
+        System.out.println(spinner.getSpinSum());
+        System.out.println(spinner.averageSpin() + "\n");
+
+        ActivityTracker tracker = new ActivityTracker(320);
+        tracker.logMinutes(60);
+        System.out.println(tracker.getTime());
+        System.out.println(tracker.getSessions());
+        System.out.println(tracker.getMaxTime());
+        System.out.println(tracker.goalAchieved() + "\n");
+
+        tracker.logMinutes(90);
+        System.out.println(tracker.getTime());
+        System.out.println(tracker.getSessions());
+        System.out.println(tracker.getMaxTime());
+        System.out.println(tracker.goalAchieved() + "\n");
+
+        tracker.logMinutes(100);
+        System.out.println(tracker.getTime());
+        System.out.println(tracker.getSessions());
+        System.out.println(tracker.getMaxTime());
+        System.out.println(tracker.goalAchieved() + "\n");
+
+        tracker.logMinutes(30);
+        System.out.println(tracker.getTime());
+        System.out.println(tracker.getSessions());
+        System.out.println(tracker.getMaxTime());
+        System.out.println(tracker.goalAchieved() + "\n");
+
+        tracker.logMinutes(20);
+        System.out.println(tracker.getTime());
+        System.out.println(tracker.getSessions());
+        System.out.println(tracker.getMaxTime());
+        System.out.println(tracker.goalAchieved() + "\n");
+
+        tracker.logMinutes(45);
+        System.out.println(tracker.getTime());
+        System.out.println(tracker.getSessions());
+        System.out.println(tracker.getMaxTime());
+        System.out.println(tracker.goalAchieved() + "\n");
+
+        tracker.logMinutes(80);
+        System.out.println(tracker.getTime());
+        System.out.println(tracker.getSessions());
+        System.out.println(tracker.getMaxTime());
+        System.out.println(tracker.goalAchieved() + "\n");
     }
 }
 //Our purpose is to create beauty!
